@@ -900,5 +900,18 @@
     ],
     "answer": "103",
     "explanation": "Woni 23 + Liv 21 + Minami 21 + May 19 + Zena 19 = 103."
+  },
+  {
+    "id": "d51",
+    "category": "RESCENE",
+    "text": "Who choreographed 'Baekhwa Yoran (Inside Out)'?",
+    "options": [
+      "HolyBang",
+      "BEBE",
+      "1MILLION",
+      "LACHICA"
+    ],
+    "answer": "BEBE",
+    "explanation": "Street Woman Fighter 2 winners BEBE (leader: Bada) created the choreography."
   }
 ]
